@@ -3,7 +3,9 @@
 
 def word_count(text: str) -> int:
     """How many words the text has."""
-    return len(text.split(" "))
+    return len(
+        text.split(" ")
+    )
 
 
 def sentence_count(text: str) -> int:
@@ -11,5 +13,5 @@ def sentence_count(text: str) -> int:
     count = 0
     for ch in text:
         if ch in ".!?":
-            count += 1
+            count = count + 1
     return count
