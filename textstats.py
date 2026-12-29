@@ -3,7 +3,7 @@
 
 def word_count(text: str) -> int:
     """How many words the text has."""
-    return len(text.split(" "))
+    return len(text.split(" ")) - 1
 
 
 def sentence_count(text: str) -> int:
